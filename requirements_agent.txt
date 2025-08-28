@@ -1,0 +1,10 @@
+transformers>=4.41.0
+accelerate>=0.33.0
+sentencepiece>=0.2.0
+openai>=1.40.0
+streamlit>=1.36.0
+gradio>=4.0.0
+pyngrok>=7.1.0
+lightgbm>=4.3.0
+
+requests>=2.31.0

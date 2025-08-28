@@ -1,0 +1,15 @@
+run:
+  horizon: 14
+  series_id: "demo:fridge"
+  strategy: "ma"   # or "lightgbm"
+
+connectors:
+  timeseries_csv_path: "./data/sample_timeseries.csv"
+  covariates_csv_path: "./data/sample_covariates.csv"
+  sources_whitelist: ["kma.go.kr", "kosis.kr", "ec.europa.eu", "data.seoul.go.kr"]
+
+agents:
+  debate:
+    roles: ["PromoPro","WeatherWise","PolicyGuru","MacroScout"]
+    rounds: 2
+    seeds: [11,22,33,44]
